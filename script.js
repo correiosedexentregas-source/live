@@ -364,21 +364,21 @@ function cartaoCadeado(item, categoria, tipoEtiqueta) {
     '" alt="" loading="lazy" onerror="this.style.display=\'none\'">' +
     '<span class="lock-tipo">' +
     tipoEtiqueta +
-    "</span>" +
+    "<​/span>" +
     '<div class="lock-cover"><div class="lock-icon">🔒</div><div class="lock-label">BLOQUEADO</div></div>' +
-    "</div>" +
+    "<​/div>" +
     '<div class="lock-info">' +
     '<div class="lock-nome">' +
     item.nome +
-    "</div>" +
+    "<​/div>" +
     '<div class="lock-desc">' +
     (item.descricao || "") +
-    "</div>" +
+    "<​/div>" +
     '<div class="lock-preco">' +
     moeda(item.preco) +
-    "</div>" +
+    "<​/div>" +
     '<button class="btn btn-main">🔓 CONTRATAR</button>' +
-    "</div>";
+    "<​/div>";
   d.querySelector("button").addEventListener("click", () =>
     abrirContratacao(item, categoria),
   );
@@ -397,19 +397,19 @@ function cartaoVideo(item, categoria) {
     '<span class="lock-tipo">VÍDEO</span>' +
     '<div class="play-cover"><div class="play-btn">▶</div></div>' +
     '<span class="play-mini-lock">🔒 PAGAR PARA ASSISTIR</span>' +
-    "</div>" +
+    "<​/div>" +
     '<div class="lock-info">' +
     '<div class="lock-nome">' +
     item.nome +
-    "</div>" +
+    "<​/div>" +
     '<div class="lock-desc">' +
     (item.descricao || "") +
-    "</div>" +
+    "<​/div>" +
     '<div class="lock-preco">' +
     moeda(item.preco) +
-    "</div>" +
+    "<​/div>" +
     '<button class="btn btn-main">▶ ASSISTIR</button>' +
-    "</div>";
+    "<​/div>";
   // o card INTEIRO (imagem, play ou botão) abre o PIX
   d.addEventListener("click", () => abrirContratacao(item, categoria));
   return d;
@@ -426,7 +426,7 @@ function cartaoGratis(item) {
     '<span class="gratis-tag">🎁 GRÁTIS</span>' +
     '<div class="gratis-nome">' +
     item.nome +
-    "</div>";
+    "<​/div>";
   return d;
 }
 
@@ -435,14 +435,14 @@ function cartaoPreco(item, categoria) {
   d.className = "card" + (item.destaque ? " destaque" : "");
   d.innerHTML =
     (item.destaque ? '<span class="tag">MAIS VENDIDO</span>' : "") +
-    "<h3>" +
+    "<​h3>" +
     item.nome +
     '</h3><div class="preco">' +
     moeda(item.preco) +
-    "</div>" +
-    "<ul>" +
-    item.itens.map((i) => "<li>✔ " + i + "</li>").join("") +
-    "</ul>" +
+    "<​/div>" +
+    "<​ul>" +
+    item.itens.map((i) => "<li>✔ " + i + "<​/li>").join("") +
+    "<​/ul>" +
     '<button class="btn btn-main">CONTRATAR</button>';
   d.querySelector("button").addEventListener("click", () =>
     abrirContratacao(item, categoria),
