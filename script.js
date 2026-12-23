@@ -10,7 +10,7 @@
 // 1) COLOQUE SEU NÚMERO DO WHATSAPP AQUI
 // Formato: 55 + DDD + número, só números. Ex: 5511999999999
 // =========================================================
-const WHATSAPP = "5500000000000";
+const WHATSAPP = "5547992479380";
 
 // =========================================================
 // 2) DADOS DO PERFIL
