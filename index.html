@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fernanda | Conteúdo Exclusivo +18</title>
+    <meta
+      name="description"
+      content="Conteúdo exclusivo +18. Apenas para maiores de 18 anos."
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ============ AVISO DE IDADE (+18) ============ -->
+    <div id="ageGate" class="age-gate">
+      <div class="age-box">
+        <div class="age-18">+18</div>
+        <h2>Conteúdo para adultos</h2>
+        <p>
+          Este site contém material destinado exclusivamente a maiores de 18
+          anos.
+        </p>
+        <button id="ageYes" class="btn btn-main">Tenho 18 anos ou mais</button>
+        <button id="ageNo" class="btn btn-ghost">Sou menor de idade</button>
+      </div>
+    </div>
+
+    <!-- ============ TOPO / PERFIL ============ -->
+    <header class="hero" id="hero">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <img id="fotoPerfil" class="avatar" alt="Foto de perfil" src="" />
+        <h1 id="nomePerfil">Fernanda</h1>
+        <p id="bioPerfil" class="bio"></p>
+        <div id="statusLive" class="live-badge"></div>
+        <a href="#pacotes" class="btn btn-main">VER PACOTES</a>
+      </div>
+    </header>
+
+    <!-- FOTOS GRÁTIS – FAIXA 1 (topo) -->
+    <section class="section gratis" id="gratisTopo">
+      <h2 class="title">🎁 Amostra grátis</h2>
+      <div id="listaGratisTopo" class="grid grid-gratis"></div>
+    </section>
+
+    <!-- ============ COMO FUNCIONA (explica o cadeado) ============ -->
+    <section class="section" id="como">
+      <h2 class="title">Como funciona o 🔒 cadeado</h2>
+      <div class="steps">
+        <div class="step">
+          <span>1</span>
+          <p>Escolha o conteúdo com o <b>🔒 cadeado</b></p>
+        </div>
+        <div class="step">
+          <span>2</span>
+          <p>Clique em <b>CONTRATAR</b> e pague pelo <b>PIX</b></p>
+        </div>
+        <div class="step">
+          <span>3</span>
+          <p>
+            Clique em <b>JÁ PAGUEI</b> e envie o comprovante no <b>WhatsApp</b>
+          </p>
+        </div>
+        <div class="step">
+          <span>4</span>
+          <p>Eu libero seu acesso <b>manualmente</b> 💖</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PACOTES ============ -->
+    <section class="section alt" id="pacotes">
+      <h2 class="title">Pacotes</h2>
+      <div id="listaPacotes" class="grid grid-3"></div>
+    </section>
+
+    <!-- ============ FOTOS ============ -->
+    <section class="section" id="fotos">
+      <h2 class="title">Fotos exclusivas</h2>
+      <p class="sub">Toque em <b>CONTRATAR</b> para desbloquear</p>
+      <div id="listaFotos" class="grid grid-lock"></div>
+    </section>
+
+    <!-- FOTOS GRÁTIS – FAIXA 2 (meio) -->
+    <section class="section gratis" id="gratisMeio">
+      <h2 class="title">🎁 Mais uma de presente</h2>
+      <div id="listaGratisMeio" class="grid grid-gratis"></div>
+    </section>
+
+    <!-- ============ VÍDEOS ============ -->
+    <section class="section alt" id="videos">
+      <h2 class="title">Vídeos exclusivos</h2>
+      <p class="sub">
+        Somente capas de prévia. O vídeo é enviado após o pagamento.
+      </p>
+      <div id="listaVideos" class="grid grid-lock"></div>
+    </section>
+
+    <!-- ============ GRUPOS VIP ============ -->
+    <section class="section" id="grupos">
+      <h2 class="title">Grupos VIP</h2>
+      <div id="listaGrupos" class="grid grid-lock"></div>
+    </section>
+
+    <!-- ============ MENTORIA ============ -->
+    <section class="section alt" id="mentoria">
+      <h2 class="title">Grupos de mentoria</h2>
+      <div id="listaMentoria" class="grid grid-lock"></div>
+    </section>
+
+    <!-- FOTOS GRÁTIS – FAIXA 3 (fim) -->
+    <section class="section gratis" id="gratisFim">
+      <h2 class="title">🎁 Presente final</h2>
+      <div id="listaGratisFim" class="grid grid-gratis"></div>
+    </section>
+
+    <!-- ============ CHAMADAS PRIVADAS ============ -->
+    <section class="section" id="chamadas">
+      <h2 class="title">Chamadas privadas</h2>
+      <div id="listaChamadas" class="grid grid-3"></div>
+    </section>
+
+    <footer class="footer">
+      <p>
+        © <span id="ano"></span> <span id="nomeRodape"></span> • Conteúdo +18 •
+        Pagamento e entrega pelo WhatsApp
+      </p>
+    </footer>
+
+    <!-- Botão flutuante WhatsApp -->
+    <a id="btnZapFlutuante" class="zap-float" target="_blank" rel="noopener"
+      >💬</a
+    >
+
+    <!-- ============ TELA DE PAGAMENTO PIX ============ -->
+    <div id="pixModal" class="modal" aria-hidden="true">
+      <div class="modal-box">
+        <button class="modal-close" id="pixFechar" aria-label="Fechar">
+          ✕
+        </button>
+        <h3 class="pix-title">Pagamento via PIX</h3>
+
+        <div class="pix-produto">
+          <small>Você escolheu:</small>
+          <strong id="pixProduto">-</strong>
+          <div class="pix-valor" id="pixValor">R$ 0,00</div>
+        </div>
+
+        <div class="pix-qr">
+          <img id="pixQr" alt="QR Code PIX" />
+          <small id="pixQrAviso"></small>
+        </div>
+
+        <label class="pix-label">Chave PIX</label>
+        <div class="pix-linha">
+          <input id="pixChave" type="text" readonly />
+          <button class="btn btn-small" id="btnCopiarChave">
+            COPIAR CHAVE PIX
+          </button>
+        </div>
+
+        <label class="pix-label">PIX copia e cola (já com o valor)</label>
+        <div class="pix-linha">
+          <textarea id="pixCodigo" readonly rows="3"></textarea>
+          <button class="btn btn-small" id="btnCopiarCodigo">
+            COPIAR CÓDIGO PIX
+          </button>
+        </div>
+
+        <p class="pix-recebedor">Recebedor: <b id="pixRecebedor"></b></p>
+
+        <ol class="pix-instr">
+          <li>Abra o app do seu banco e escolha <b>PIX</b>.</li>
+          <li>Leia o <b>QR Code</b> ou cole o <b>código copia e cola</b>.</li>
+          <li>Confira o <b>valor</b> e o <b>nome</b> do recebedor e pague.</li>
+          <li>
+            Volte aqui e clique em <b>JÁ PAGUEI</b>. Envie o comprovante no
+            WhatsApp.
+          </li>
+        </ol>
+
+        <button class="btn btn-main btn-full" id="btnJaPaguei">
+          ✅ JÁ PAGUEI – ENVIAR COMPROVANTE
+        </button>
+        <p class="pix-aviso">
+          A liberação é manual, feita por mim após conferir o pagamento.
+        </p>
+      </div>
+    </div>
+
+    <div id="toast" class="toast"></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
